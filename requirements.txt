@@ -1,0 +1,8 @@
+# Numerical and ML libraries
+numpy==1.26.4
+scipy==1.16.1
+scikit-learn==1.7.1
+
+# Utilities
+joblib==1.5.2
+threadpoolctl==3.6.0

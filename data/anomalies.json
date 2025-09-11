@@ -1,0 +1,904 @@
+[
+  {
+    "event_index": 1,
+    "scores": {
+      "touch": -0.7173363938719488,
+      "typing": 0.41481319802684524,
+      "app": 1.1347855284859372,
+      "movement": -0.3982255377875525
+    },
+    "fraud_labels": [
+      "touch"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 547,
+        "y": 560,
+        "pressure": 0.225
+      },
+      "typing_features": {
+        "key": "l",
+        "duration": 0.408,
+        "interval": 0.287
+      },
+      "app_features": {
+        "app_name": "Instagram",
+        "duration": 265
+      },
+      "movement_features": {
+        "dx": 1.206568506624123,
+        "dy": 0.11558159369287146,
+        "dt": 0.07658860151476699
+      }
+    }
+  },
+  {
+    "event_index": 2,
+    "scores": {
+      "touch": -0.6376925371371343,
+      "typing": 0.09472194827186685,
+      "app": -1.655670689102433,
+      "movement": -0.5441606540170173
+    },
+    "fraud_labels": [
+      "touch",
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 636,
+        "y": 306,
+        "pressure": 0.351
+      },
+      "typing_features": {
+        "key": "m",
+        "duration": 0.285,
+        "interval": 0.321
+      },
+      "app_features": {
+        "app_name": "WhatsApp",
+        "duration": 25
+      },
+      "movement_features": {
+        "dx": -2.7966831700584738,
+        "dy": 1.453589784311271,
+        "dt": 0.22934193067628533
+      }
+    }
+  },
+  {
+    "event_index": 3,
+    "scores": {
+      "touch": -0.20602855697999164,
+      "typing": -0.9472972063322892,
+      "app": -0.33020398574795723,
+      "movement": 0.531449617856805
+    },
+    "fraud_labels": [
+      "typing"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 668,
+        "y": 254,
+        "pressure": 0.705
+      },
+      "typing_features": {
+        "key": "k",
+        "duration": 0.199,
+        "interval": 0.134
+      },
+      "app_features": {
+        "app_name": "Instagram",
+        "duration": 139
+      },
+      "movement_features": {
+        "dx": 2.4891906235402477,
+        "dy": -0.32989287761440256,
+        "dt": 0.8003200901584694
+      }
+    }
+  },
+  {
+    "event_index": 6,
+    "scores": {
+      "touch": -0.0685145568647062,
+      "typing": -0.17024916195090561,
+      "app": 1.0068896185131369,
+      "movement": -0.8271462713851405
+    },
+    "fraud_labels": [
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 405,
+        "y": 740,
+        "pressure": 0.781
+      },
+      "typing_features": {
+        "key": "c",
+        "duration": 0.365,
+        "interval": 0.177
+      },
+      "app_features": {
+        "app_name": "unknown",
+        "duration": 254
+      },
+      "movement_features": {
+        "dx": -4.673546490276129,
+        "dy": -2.4944465757565504,
+        "dt": 0.556513899594239
+      }
+    }
+  },
+  {
+    "event_index": 10,
+    "scores": {
+      "touch": -0.26339982638560316,
+      "typing": -0.35827937710333935,
+      "app": 0.06511064507706191,
+      "movement": -0.8360445310404755
+    },
+    "fraud_labels": [
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 429,
+        "y": 1263,
+        "pressure": 0.318
+      },
+      "typing_features": {
+        "key": "u",
+        "duration": 0.392,
+        "interval": 0.103
+      },
+      "app_features": {
+        "app_name": "YouTube",
+        "duration": 173
+      },
+      "movement_features": {
+        "dx": -4.460992343456423,
+        "dy": 1.3951890718463256,
+        "dt": 0.15043552954832717
+      }
+    }
+  },
+  {
+    "event_index": 11,
+    "scores": {
+      "touch": -1.02129272150286,
+      "typing": -1.281597913652183,
+      "app": 0.14649895142338937,
+      "movement": 0.7372265521200724
+    },
+    "fraud_labels": [
+      "touch",
+      "typing"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 289,
+        "y": 316,
+        "pressure": 0.33
+      },
+      "typing_features": {
+        "key": "h",
+        "duration": 0.126,
+        "interval": 0.117
+      },
+      "app_features": {
+        "app_name": "Gmail",
+        "duration": 180
+      },
+      "movement_features": {
+        "dx": 0.5189855762050533,
+        "dy": 2.618087874404421,
+        "dt": 0.8962809514650747
+      }
+    }
+  },
+  {
+    "event_index": 12,
+    "scores": {
+      "touch": 1.1582979146860914,
+      "typing": -1.050574389866144,
+      "app": -1.8649549054215608,
+      "movement": -0.8503525789935263
+    },
+    "fraud_labels": [
+      "typing",
+      "app",
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 1020,
+        "y": 1671,
+        "pressure": 0.753
+      },
+      "typing_features": {
+        "key": "o",
+        "duration": 0.06,
+        "interval": 0.239
+      },
+      "app_features": {
+        "app_name": "Gmail",
+        "duration": 7
+      },
+      "movement_features": {
+        "dx": -2.795070511625034,
+        "dy": -4.965460021525746,
+        "dt": 0.5832045877666706
+      }
+    }
+  },
+  {
+    "event_index": 13,
+    "scores": {
+      "touch": 0.38479665938376034,
+      "typing": 0.79768975901753,
+      "app": -1.4812671755031601,
+      "movement": -0.8413680805043069
+    },
+    "fraud_labels": [
+      "app",
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 152,
+        "y": 1777,
+        "pressure": 0.809
+      },
+      "typing_features": {
+        "key": "v",
+        "duration": 0.321,
+        "interval": 0.468
+      },
+      "app_features": {
+        "app_name": "YouTube",
+        "duration": 40
+      },
+      "movement_features": {
+        "dx": -2.230204725544249,
+        "dy": -2.0193970296986254,
+        "dt": 0.24803093996901543
+      }
+    }
+  },
+  {
+    "event_index": 15,
+    "scores": {
+      "touch": 0.4526139141611876,
+      "typing": -0.00707264814775041,
+      "app": -1.8649549054215608,
+      "movement": -0.44698466835589984
+    },
+    "fraud_labels": [
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 825,
+        "y": 1830,
+        "pressure": 0.257
+      },
+      "typing_features": {
+        "key": "i",
+        "duration": 0.214,
+        "interval": 0.362
+      },
+      "app_features": {
+        "app_name": "Instagram",
+        "duration": 7
+      },
+      "movement_features": {
+        "dx": -1.4011669766836619,
+        "dy": -2.270480484165235,
+        "dt": 0.531899924129536
+      }
+    }
+  },
+  {
+    "event_index": 16,
+    "scores": {
+      "touch": 0.2896636673251967,
+      "typing": 1.0414597619463346,
+      "app": 0.2511410595829533,
+      "movement": -0.8104687313845417
+    },
+    "fraud_labels": [
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 295,
+        "y": 1117,
+        "pressure": 0.965
+      },
+      "typing_features": {
+        "key": "e",
+        "duration": 0.494,
+        "interval": 0.367
+      },
+      "app_features": {
+        "app_name": "unknown",
+        "duration": 189
+      },
+      "movement_features": {
+        "dx": 2.5310517694530006,
+        "dy": -4.692232078855648,
+        "dt": 0.046459937402593174
+      }
+    }
+  },
+  {
+    "event_index": 17,
+    "scores": {
+      "touch": 0.7361409683458898,
+      "typing": -0.4771694120542767,
+      "app": -1.7835665990752334,
+      "movement": -0.31113430392541513
+    },
+    "fraud_labels": [
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 353,
+        "y": 1808,
+        "pressure": 0.907
+      },
+      "typing_features": {
+        "key": "j",
+        "duration": 0.291,
+        "interval": 0.168
+      },
+      "app_features": {
+        "app_name": "Maps",
+        "duration": 14
+      },
+      "movement_features": {
+        "dx": -4.8400690812184735,
+        "dy": 3.6299062042921797,
+        "dt": 0.4312938387887079
+      }
+    }
+  },
+  {
+    "event_index": 20,
+    "scores": {
+      "touch": -0.7011843472128803,
+      "typing": 0.29208933913766255,
+      "app": -1.2952367609972686,
+      "movement": 0.9246035767380615
+    },
+    "fraud_labels": [
+      "touch",
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 254,
+        "y": 1106,
+        "pressure": 0.195
+      },
+      "typing_features": {
+        "key": "u",
+        "duration": 0.194,
+        "interval": 0.458
+      },
+      "app_features": {
+        "app_name": "unknown",
+        "duration": 56
+      },
+      "movement_features": {
+        "dx": 3.806075162038944,
+        "dy": 0.8059187959893848,
+        "dt": 0.8989203810034198
+      }
+    }
+  },
+  {
+    "event_index": 23,
+    "scores": {
+      "touch": -0.8294688080645488,
+      "typing": -1.6445608267278131,
+      "app": 1.2626814384587375,
+      "movement": -0.15777701461489232
+    },
+    "fraud_labels": [
+      "touch",
+      "typing"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 377,
+        "y": 202,
+        "pressure": 0.473
+      },
+      "typing_features": {
+        "key": "k",
+        "duration": 0.079,
+        "interval": 0.068
+      },
+      "app_features": {
+        "app_name": "Instagram",
+        "duration": 276
+      },
+      "movement_features": {
+        "dx": 2.7859920115521923,
+        "dy": -0.503302587295261,
+        "dt": 0.18483220234149303
+      }
+    }
+  },
+  {
+    "event_index": 24,
+    "scores": {
+      "touch": 0.3330524054635343,
+      "typing": -0.6150195411087288,
+      "app": -1.0161911392384315,
+      "movement": -0.20562132390004384
+    },
+    "fraud_labels": [
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 185,
+        "y": 1685,
+        "pressure": 0.788
+      },
+      "typing_features": {
+        "key": "l",
+        "duration": 0.263,
+        "interval": 0.159
+      },
+      "app_features": {
+        "app_name": "Gmail",
+        "duration": 80
+      },
+      "movement_features": {
+        "dx": -1.005235394991736,
+        "dy": -3.1891231489761793,
+        "dt": 0.7910912133584141
+      }
+    }
+  },
+  {
+    "event_index": 25,
+    "scores": {
+      "touch": -0.7905542225333738,
+      "typing": 0.9917041963571944,
+      "app": 0.34415626683589895,
+      "movement": 0.15669876058399335
+    },
+    "fraud_labels": [
+      "touch"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 161,
+        "y": 893,
+        "pressure": 0.317
+      },
+      "typing_features": {
+        "key": "m",
+        "duration": 0.359,
+        "interval": 0.482
+      },
+      "app_features": {
+        "app_name": "Maps",
+        "duration": 197
+      },
+      "movement_features": {
+        "dx": 1.1299647610731656,
+        "dy": 2.541520393001262,
+        "dt": 0.3341881683419845
+      }
+    }
+  },
+  {
+    "event_index": 26,
+    "scores": {
+      "touch": 0.6555219420855521,
+      "typing": -0.8589536414013712,
+      "app": 1.4370849520580107,
+      "movement": 1.3756509435425575
+    },
+    "fraud_labels": [
+      "typing"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 1039,
+        "y": 432,
+        "pressure": 0.995
+      },
+      "typing_features": {
+        "key": "u",
+        "duration": 0.072,
+        "interval": 0.277
+      },
+      "app_features": {
+        "app_name": "unknown",
+        "duration": 291
+      },
+      "movement_features": {
+        "dx": 3.9891367006163048,
+        "dy": 3.839593570336632,
+        "dt": 0.9803937395438895
+      }
+    }
+  },
+  {
+    "event_index": 29,
+    "scores": {
+      "touch": 0.06363980965995968,
+      "typing": 0.5488662443542374,
+      "app": -0.22556187758839333,
+      "movement": -0.696174514448184
+    },
+    "fraud_labels": [
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 1019,
+        "y": 1012,
+        "pressure": 0.214
+      },
+      "typing_features": {
+        "key": "v",
+        "duration": 0.398,
+        "interval": 0.331
+      },
+      "app_features": {
+        "app_name": "Maps",
+        "duration": 148
+      },
+      "movement_features": {
+        "dx": 0.5165468711537402,
+        "dy": -1.3559899330305214,
+        "dt": 0.0294761415773621
+      }
+    }
+  },
+  {
+    "event_index": 31,
+    "scores": {
+      "touch": 0.11855737127552955,
+      "typing": -0.3916073152959074,
+      "app": -1.5161478782230147,
+      "movement": 0.16145854706209314
+    },
+    "fraud_labels": [
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 175,
+        "y": 1648,
+        "pressure": 0.641
+      },
+      "typing_features": {
+        "key": "p",
+        "duration": 0.403,
+        "interval": 0.084
+      },
+      "app_features": {
+        "app_name": "Gmail",
+        "duration": 37
+      },
+      "movement_features": {
+        "dx": 1.6183417629990426,
+        "dy": -1.0256787381250465,
+        "dt": 0.633697885274142
+      }
+    }
+  },
+  {
+    "event_index": 36,
+    "scores": {
+      "touch": 1.314190098565737,
+      "typing": -1.3260738094000253,
+      "app": 0.4139176722756082,
+      "movement": -0.9189067469506292
+    },
+    "fraud_labels": [
+      "typing",
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 876,
+        "y": 1818,
+        "pressure": 0.925
+      },
+      "typing_features": {
+        "key": "s",
+        "duration": 0.097,
+        "interval": 0.133
+      },
+      "app_features": {
+        "app_name": "Gmail",
+        "duration": 203
+      },
+      "movement_features": {
+        "dx": -2.009712228890508,
+        "dy": -4.693719326422231,
+        "dt": 0.4166488104403125
+      }
+    }
+  },
+  {
+    "event_index": 38,
+    "scores": {
+      "touch": -0.4501463371894068,
+      "typing": -0.7707006914119209,
+      "app": -1.1324601483046137,
+      "movement": 0.8516482616931261
+    },
+    "fraud_labels": [
+      "typing",
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 984,
+        "y": 336,
+        "pressure": 0.189
+      },
+      "typing_features": {
+        "key": "u",
+        "duration": 0.077,
+        "interval": 0.295
+      },
+      "app_features": {
+        "app_name": "Instagram",
+        "duration": 70
+      },
+      "movement_features": {
+        "dx": 4.172131736623362,
+        "dy": 3.7618246654399012,
+        "dt": 0.5115841706224158
+      }
+    }
+  },
+  {
+    "event_index": 39,
+    "scores": {
+      "touch": -0.8896197553425718,
+      "typing": 1.10659059916635,
+      "app": -0.1790542739619205,
+      "movement": -0.931584320360261
+    },
+    "fraud_labels": [
+      "touch",
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 515,
+        "y": 498,
+        "pressure": 0.145
+      },
+      "typing_features": {
+        "key": "s",
+        "duration": 0.423,
+        "interval": 0.451
+      },
+      "app_features": {
+        "app_name": "Gmail",
+        "duration": 152
+      },
+      "movement_features": {
+        "dx": 0.9323930040837904,
+        "dy": -4.098795713724809,
+        "dt": 0.04686149175912547
+      }
+    }
+  },
+  {
+    "event_index": 40,
+    "scores": {
+      "touch": 0.4795933431428263,
+      "typing": -1.5347108031340486,
+      "app": 1.0533972221396097,
+      "movement": -0.8549578184854969
+    },
+    "fraud_labels": [
+      "typing",
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 1008,
+        "y": 1319,
+        "pressure": 0.398
+      },
+      "typing_features": {
+        "key": "t",
+        "duration": 0.111,
+        "interval": 0.066
+      },
+      "app_features": {
+        "app_name": "unknown",
+        "duration": 258
+      },
+      "movement_features": {
+        "dx": -4.412557158455435,
+        "dy": 2.085522961508599,
+        "dt": 0.06213062272726207
+      }
+    }
+  },
+  {
+    "event_index": 43,
+    "scores": {
+      "touch": -0.15003975068532252,
+      "typing": 0.649681967430528,
+      "app": -1.644043788195815,
+      "movement": -0.6209523995728937
+    },
+    "fraud_labels": [
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 497,
+        "y": 117,
+        "pressure": 0.972
+      },
+      "typing_features": {
+        "key": "k",
+        "duration": 0.267,
+        "interval": 0.481
+      },
+      "app_features": {
+        "app_name": "unknown",
+        "duration": 26
+      },
+      "movement_features": {
+        "dx": 0.08148042643624898,
+        "dy": -2.4357624099904926,
+        "dt": 0.2442279126154611
+      }
+    }
+  },
+  {
+    "event_index": 44,
+    "scores": {
+      "touch": 0.23550617680869979,
+      "typing": -0.5832109312415831,
+      "app": -0.9115490310788678,
+      "movement": -0.6290829141481278
+    },
+    "fraud_labels": [
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 364,
+        "y": 1898,
+        "pressure": 0.439
+      },
+      "typing_features": {
+        "key": "f",
+        "duration": 0.109,
+        "interval": 0.313
+      },
+      "app_features": {
+        "app_name": "YouTube",
+        "duration": 89
+      },
+      "movement_features": {
+        "dx": -2.239722626524566,
+        "dy": -4.395009111114241,
+        "dt": 0.664373967017401
+      }
+    }
+  },
+  {
+    "event_index": 48,
+    "scores": {
+      "touch": -0.561690514768273,
+      "typing": 1.1977352409619044,
+      "app": -0.19068117486853872,
+      "movement": -0.05287419059573262
+    },
+    "fraud_labels": [
+      "touch"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 235,
+        "y": 1279,
+        "pressure": 0.232
+      },
+      "typing_features": {
+        "key": "f",
+        "duration": 0.414,
+        "interval": 0.483
+      },
+      "app_features": {
+        "app_name": "YouTube",
+        "duration": 151
+      },
+      "movement_features": {
+        "dx": 2.6699162365742684,
+        "dy": -0.5827199551148823,
+        "dt": 0.29601191060220927
+      }
+    }
+  },
+  {
+    "event_index": 49,
+    "scores": {
+      "touch": -0.35638917150527644,
+      "typing": -0.3523572156590806,
+      "app": -1.0743256437715227,
+      "movement": -0.09537483908141464
+    },
+    "fraud_labels": [
+      "app"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 288,
+        "y": 1463,
+        "pressure": 0.255
+      },
+      "typing_features": {
+        "key": "g",
+        "duration": 0.119,
+        "interval": 0.363
+      },
+      "app_features": {
+        "app_name": "YouTube",
+        "duration": 75
+      },
+      "movement_features": {
+        "dx": -4.035998585245196,
+        "dy": 0.8544515243372119,
+        "dt": 0.806109358190054
+      }
+    }
+  },
+  {
+    "event_index": 50,
+    "scores": {
+      "touch": -0.49589687198871024,
+      "typing": -0.7108299153411151,
+      "app": 0.7278439967542999,
+      "movement": -0.9686366844982266
+    },
+    "fraud_labels": [
+      "movement"
+    ],
+    "event": {
+      "touch_features": {
+        "x": 76,
+        "y": 877,
+        "pressure": 0.64
+      },
+      "typing_features": {
+        "key": "v",
+        "duration": 0.257,
+        "interval": 0.14
+      },
+      "app_features": {
+        "app_name": "Maps",
+        "duration": 230
+      },
+      "movement_features": {
+        "dx": -4.283487544024612,
+        "dy": -4.321367325458278,
+        "dt": 0.569891713422302
+      }
+    }
+  }
+]
