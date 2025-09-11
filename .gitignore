@@ -1,9 +1,15 @@
+# Python virtual environment
 venv/
+
+# Byte-compiled / optimized / DLL files
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+
+# macOS system files
 .DS_Store
+
+# Other temporary files
 *.sqlite3
-
-
+*.log
+*.tmp
